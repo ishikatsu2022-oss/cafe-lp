@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -L -o images/gallery-1.jpg \"https://images.pexels.com/photos/4552172/pexels-photo-4552172.jpeg?auto=compress&cs=tinysrgb&w=600\")",
+      "Bash(curl -L -o images/gallery-2.jpg \"https://images.pexels.com/photos/459265/pexels-photo-459265.jpeg?auto=compress&cs=tinysrgb&w=600\")",
+      "Bash(curl -L -o images/gallery-3.jpg \"https://images.pexels.com/photos/13119734/pexels-photo-13119734.jpeg?auto=compress&cs=tinysrgb&w=600\")",
+      "Bash(curl -L -o images/gallery-4.jpg \"https://images.pexels.com/photos/29516134/pexels-photo-29516134.jpeg?auto=compress&cs=tinysrgb&w=600\")",
+      "Bash(curl -L -o images/gallery-5.jpg \"https://images.pexels.com/photos/17467111/pexels-photo-17467111.jpeg?auto=compress&cs=tinysrgb&w=600\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(gh auth:*)"
+    ]
+  }
+}

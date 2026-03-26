@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KOMOREBI COFFEE | 木漏れ日珈琲</title>
+  <meta name="description" content="一杯の珈琲が、あなたの一日を変える。KOMOREBI COFFEEは、産地直送のスペシャルティコーヒーと毎朝手作りのスイーツをお届けする、木のぬくもりあふれるカフェです。">
+  <meta property="og:title" content="KOMOREBI COFFEE | 木漏れ日珈琲">
+  <meta property="og:description" content="一杯の珈琲が、あなたの一日を変える。産地直送のスペシャルティコーヒーと手作りスイーツのカフェ。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ナビゲーション -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">
+        <span class="header__logo-en">KOMOREBI</span>
+        <span class="header__logo-sub">COFFEE</span>
+      </a>
+      <button class="header__hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li><a href="#concept" class="header__nav-link">コンセプト</a></li>
+          <li><a href="#menu" class="header__nav-link">メニュー</a></li>
+          <li><a href="#features" class="header__nav-link">こだわり</a></li>
+          <li><a href="#access" class="header__nav-link">アクセス</a></li>
+          <li><a href="#gallery" class="header__nav-link">ギャラリー</a></li>
+          <li><a href="#contact" class="header__nav-link">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ヒーローセクション -->
+  <section class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__logo-en">KOMOREBI COFFEE</p>
+      <p class="hero__logo-jp">木漏れ日珈琲</p>
+      <h1 class="hero__catch">一杯の珈琲が、<br>あなたの一日を変える。</h1>
+      <a href="#menu" class="hero__cta">メニューを見る</a>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- コンセプト -->
+  <section class="concept section" id="concept">
+    <div class="container">
+      <div class="section__header fade-in">
+        <p class="section__label">Concept</p>
+        <h2 class="section__title">私たちの想い</h2>
+      </div>
+      <div class="concept__grid">
+        <div class="concept__text fade-in">
+          <p>KOMOREBI COFFEEは、「木漏れ日のようにやさしく、心に染み入る一杯を」という想いから生まれました。</p>
+          <p>世界各地から厳選したスペシャルティコーヒー豆を、一杯一杯丁寧にハンドドリップ。豆の個性を最大限に引き出す焙煎と抽出で、奥深い味わいをお届けします。</p>
+          <p>木のぬくもりに包まれた店内で、ゆったりとした時間をお過ごしください。忙しい日常の中にある、小さな幸せのひとときを。</p>
+        </div>
+        <div class="concept__image fade-in">
+          <img src="images/concept.jpg" alt="KOMOREBI COFFEEの店内" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- メニュー -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section__header fade-in">
+        <p class="section__label">Menu</p>
+        <h2 class="section__title">メニュー</h2>
+      </div>
+      <div class="menu__tabs fade-in">
+        <button class="menu__tab active" data-tab="drink">ドリンク</button>
+        <button class="menu__tab" data-tab="food">フード</button>
+        <button class="menu__tab" data-tab="sweet">スイーツ</button>
+      </div>
+      <div class="menu__content">
+        <!-- ドリンク -->
+        <div class="menu__panel active" id="tab-drink">
+          <div class="menu__grid fade-in">
+            <div class="menu__card">
+              <div class="menu__card-image"><img src="images/menu-drip.jpg" alt="ハンドドリップコーヒー" loading="lazy"></div>
+              <div class="menu__card-body">
+                <h3 class="menu__card-name">ハンドドリップコーヒー</h3>
+                <p class="menu__card-price">&yen;550</p>
+                <p class="menu__card-desc">産地直送の豆を一杯ずつ丁寧にドリップ。豆の個性が際立つ一杯。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-image"><img src="images/menu-latte.jpg" alt="カフェラテ" loading="lazy"></div>
+              <div class="menu__card-body">
+                <h3 class="menu__card-name">カフェラテ</h3>
+                <p class="menu__card-price">&yen;600</p>
+                <p class="menu__card-desc">エスプレッソとスチームミルクの絶妙なバランス。ラテアート付き。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-image"><img src="images/menu-croissant.jpg" alt="抹茶ラテ" loading="lazy"></div>
+              <div class="menu__card-body">
+                <h3 class="menu__card-name">抹茶ラテ</h3>
+                <p class="menu__card-price">&yen;650</p>
+                <p class="menu__card-desc">京都産の上質な抹茶を使用。ほろ苦さとミルクの甘さが調和。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-image"><img src="images/menu-pastry.jpg" alt="季節のスペシャルティ" loading="lazy"></div>
+              <div class="menu__card-body">
+                <h3 class="menu__card-name">季節のスペシャルティ</h3>
+                <p class="menu__card-price">&yen;700</p>
+                <p class="menu__card-desc">季節ごとに変わる限定ドリンク。バリスタのおすすめをぜひ。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- フード -->
+        <div class="menu__panel" id="tab-food">
+          <div class="menu__grid fade-in">
+            <div class="menu__card">
+              <div class="menu__card-image"><img src="images/menu-plate.jpg" alt="自家製キッシュプレート" loading="lazy"></div>
+              <div class="menu__card-body">
+                <h3 class="menu__card-name">自家製キッシュプレート</h3>
+                <p class="menu__card-price">&yen;1,200</p>
+                <p class="menu__card-desc">季節の野菜をたっぷり使った焼きたてキッシュ。サラダ・スープ付き。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-image"><img src="images/menu-pastry.jpg" alt="クロックムッシュ" loading="lazy"></div>
+              <div class="menu__card-body">
+                <h3 class="menu__card-name">クロックムッシュ</h3>
+                <p class="menu__card-price">&yen;950</p>
+                <p class="menu__card-desc">とろけるチーズとベシャメルソースの贅沢なホットサンド。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-image"><img src="images/menu-plate.jpg" alt="本日のプレートランチ" loading="lazy"></div>
+              <div class="menu__card-body">
+                <h3 class="menu__card-name">本日のプレートランチ</h3>
+                <p class="menu__card-price">&yen;1,400</p>
+                <p class="menu__card-desc">日替わりのメインとデリ3種。ドリンクセットは+¥300。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- スイーツ -->
+        <div class="menu__panel" id="tab-sweet">
+          <div class="menu__grid fade-in">
+            <div class="menu__card">
+              <div class="menu__card-image"><img src="images/menu-cake.jpg" alt="季節のパフェ" loading="lazy"></div>
+              <div class="menu__card-body">
+                <h3 class="menu__card-name">季節のパフェ</h3>
+                <p class="menu__card-price">&yen;850</p>
+                <p class="menu__card-desc">旬のフルーツを贅沢に使った、パティシエ自慢の逸品。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-image"><img src="images/menu-croissant.jpg" alt="バスクチーズケーキ" loading="lazy"></div>
+              <div class="menu__card-body">
+                <h3 class="menu__card-name">バスクチーズケーキ</h3>
+                <p class="menu__card-price">&yen;650</p>
+                <p class="menu__card-desc">外はこんがり、中はとろり。濃厚な味わいがコーヒーと相性抜群。</p>
+              </div>
+            </div>
+            <div class="menu__card">
+              <div class="menu__card-image"><img src="images/menu-drip.jpg" alt="自家製スコーンセット" loading="lazy"></div>
+              <div class="menu__card-body">
+                <h3 class="menu__card-name">自家製スコーンセット</h3>
+                <p class="menu__card-price">&yen;700</p>
+                <p class="menu__card-desc">毎朝焼き上げるスコーン2種。クロテッドクリーム・ジャム付き。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- こだわり -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section__header fade-in">
+        <p class="section__label">Features</p>
+        <h2 class="section__title">私たちのこだわり</h2>
+      </div>
+      <div class="features__grid fade-in">
+        <div class="features__item">
+          <div class="features__icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 48c0-8 6-14 12-20 6 6 12 12 12 20a12 12 0 01-24 0z" stroke="currentColor" stroke-width="2" fill="none"/>
+              <path d="M32 28V8" stroke="currentColor" stroke-width="2"/>
+              <path d="M26 14l6-6 6 6" stroke="currentColor" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+          <h3 class="features__name">産地直送の豆</h3>
+          <p class="features__desc">エチオピア、グアテマラ、コロンビアなど世界各地から厳選。スペシャルティコーヒーのみを使用しています。</p>
+        </div>
+        <div class="features__item">
+          <div class="features__icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="36" r="14" stroke="currentColor" stroke-width="2" fill="none"/>
+              <path d="M32 22V10" stroke="currentColor" stroke-width="2"/>
+              <path d="M20 26l-6-6" stroke="currentColor" stroke-width="2"/>
+              <path d="M44 26l6-6" stroke="currentColor" stroke-width="2"/>
+              <path d="M26 36h12" stroke="currentColor" stroke-width="2"/>
+              <path d="M32 30v12" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="features__name">毎日焼き上げるスイーツ</h3>
+          <p class="features__desc">パティシエが毎朝手作り。季節のフルーツやこだわりの素材を使った焼きたてをお届けします。</p>
+        </div>
+        <div class="features__item">
+          <div class="features__icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="12" y="24" width="40" height="28" rx="4" stroke="currentColor" stroke-width="2" fill="none"/>
+              <path d="M20 24V16a12 12 0 0124 0v8" stroke="currentColor" stroke-width="2" fill="none"/>
+              <path d="M24 38h16" stroke="currentColor" stroke-width="2"/>
+              <path d="M24 44h10" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="features__name">居心地のよい空間</h3>
+          <p class="features__desc">天然木のテーブルとやわらかな照明。木漏れ日のような心地よさで、ゆったりくつろげる空間です。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="access section" id="access">
+    <div class="container">
+      <div class="section__header fade-in">
+        <p class="section__label">Access</p>
+        <h2 class="section__title">店舗情報</h2>
+      </div>
+      <div class="access__grid fade-in">
+        <div class="access__map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.828030263532!2d139.76454931525882!3d35.68123618019432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bfbd89f700b%3A0x277c49ba34ed38!2z5p2x5Lqs6aeF!5e0!3m2!1sja!2sjp!4v1680000000000"
+            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="KOMOREBI COFFEE アクセスマップ">
+          </iframe>
+        </div>
+        <div class="access__info">
+          <table class="access__table">
+            <tr>
+              <th>店名</th>
+              <td>KOMOREBI COFFEE（木漏れ日珈琲）</td>
+            </tr>
+            <tr>
+              <th>住所</th>
+              <td>〒100-0005<br>東京都千代田区丸の内1-9-1 グランフォレスト丸の内 1F</td>
+            </tr>
+            <tr>
+              <th>営業時間</th>
+              <td>9:00〜19:00</td>
+            </tr>
+            <tr>
+              <th>定休日</th>
+              <td>毎週水曜日</td>
+            </tr>
+            <tr>
+              <th>電話番号</th>
+              <td><a href="tel:03-1234-5678">03-1234-5678</a></td>
+            </tr>
+            <tr>
+              <th>SNS</th>
+              <td>
+                <div class="access__sns">
+                  <a href="#" class="access__sns-link" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                  </a>
+                  <a href="#" class="access__sns-link" aria-label="X (Twitter)">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                  </a>
+                  <a href="#" class="access__sns-link" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                  </a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ギャラリー -->
+  <section class="gallery section" id="gallery">
+    <div class="section__header fade-in">
+      <p class="section__label">Gallery</p>
+      <h2 class="section__title">日々のひとこま</h2>
+    </div>
+    <div class="gallery__grid fade-in">
+      <div class="gallery__item">
+        <img src="images/gallery-1.jpg" alt="ラテアート" loading="lazy">
+        <div class="gallery__overlay">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+      </div>
+      <div class="gallery__item">
+        <img src="images/gallery-2.jpg" alt="焼きたてスコーン" loading="lazy">
+        <div class="gallery__overlay">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+      </div>
+      <div class="gallery__item">
+        <img src="images/gallery-3.jpg" alt="店内の風景" loading="lazy">
+        <div class="gallery__overlay">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+      </div>
+      <div class="gallery__item">
+        <img src="images/gallery-4.jpg" alt="季節のパフェ" loading="lazy">
+        <div class="gallery__overlay">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+      </div>
+      <div class="gallery__item">
+        <img src="images/gallery-5.jpg" alt="コーヒー豆" loading="lazy">
+        <div class="gallery__overlay">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+      </div>
+      <div class="gallery__item">
+        <img src="images/gallery-6.jpg" alt="キッシュプレート" loading="lazy">
+        <div class="gallery__overlay">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </div>
+      </div>
+    </div>
+    <p class="gallery__follow">@komorebi_coffee をフォロー</p>
+  </section>
+
+  <!-- お問い合わせ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section__header fade-in">
+        <p class="section__label">Contact</p>
+        <h2 class="section__title">お問い合わせ</h2>
+      </div>
+      <form class="contact__form fade-in" id="contactForm">
+        <div class="contact__field">
+          <label for="name">お名前</label>
+          <input type="text" id="name" name="name" required placeholder="山田 太郎">
+        </div>
+        <div class="contact__field">
+          <label for="email">メールアドレス</label>
+          <input type="email" id="email" name="email" required placeholder="example@email.com">
+        </div>
+        <div class="contact__field">
+          <label for="message">メッセージ</label>
+          <textarea id="message" name="message" rows="6" required placeholder="お気軽にお問い合わせください"></textarea>
+        </div>
+        <button type="submit" class="contact__submit">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- モーダル -->
+  <div class="modal" id="modal">
+    <div class="modal__content">
+      <div class="modal__icon">&#10003;</div>
+      <h3 class="modal__title">送信しました（デモ）</h3>
+      <p class="modal__text">お問い合わせありがとうございます。<br>こちらはデモ用のフォームのため、実際の送信は行われません。</p>
+      <button class="modal__close" id="modalClose">閉じる</button>
+    </div>
+  </div>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">
+          <span class="footer__logo-en">KOMOREBI COFFEE</span>
+          <span class="footer__logo-jp">木漏れ日珈琲</span>
+        </div>
+        <div class="footer__sns">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2024 KOMOREBI COFFEE. All Rights Reserved.</p>
+    </div>
+    <button class="footer__totop" id="toTop" aria-label="ページトップへ戻る">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
